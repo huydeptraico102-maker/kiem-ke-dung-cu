@@ -1,10 +1,10 @@
-const CACHE_NAME = 'cssd-kiem-ke-943f2508b35f';
+const CACHE_NAME = 'cssd-kiem-ke-c57354fab1b9';
 const PRECACHE_URLS = [
   "./",
+  "./assets/index-26vZBsbw.js",
   "./assets/index-Carrt421.css",
-  "./assets/index-hBQiMvQc.js",
-  "./assets/web-C9vrC9et.js",
-  "./assets/web-TgXQCQpt.js",
+  "./assets/web-DkVxK_AM.js",
+  "./assets/web-jBQPGe8T.js",
   "./icons/apple-touch-icon.png",
   "./icons/cssd-badge.png",
   "./icons/icon-192.png",
@@ -48,10 +48,15 @@ self.addEventListener('fetch', (event) => {
     const lastSegment = url.pathname.split('/').pop() || '';
     if (!lastSegment.includes('.') || lastSegment === 'index.html') {
       event.respondWith(
-        caches.match('./index.html').then((cached) => {
-          if (cached) return cached;
-          return fetch(request).catch(() => caches.match('./'));
-        })
+        fetch(request)
+          .then((response) => {
+            if (response && response.status === 200 && response.type === 'basic') {
+              const copy = response.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+            }
+            return response;
+          })
+          .catch(() => caches.match('./index.html').then((c) => c || caches.match('./')))
       );
       return;
     }
