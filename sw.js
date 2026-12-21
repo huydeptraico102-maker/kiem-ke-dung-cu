@@ -1,10 +1,10 @@
-const CACHE_NAME = 'cssd-kiem-ke-416b972d5ec0';
+const CACHE_NAME = 'cssd-kiem-ke-54a85443f548';
 const PRECACHE_URLS = [
   "./",
-  "./assets/index-DJqHHP2t.js",
+  "./assets/index-BBfwHpmC.js",
   "./assets/index-oBxi9-Ih.css",
-  "./assets/web-D1yMjqnP.js",
-  "./assets/web-DarOP5Y7.js",
+  "./assets/web-BOA2wtek.js",
+  "./assets/web-CIyvG6xJ.js",
   "./icons/apple-touch-icon.png",
   "./icons/cssd-badge.png",
   "./icons/icon-192.png",
