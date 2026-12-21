@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Kiểm kê Dụng cụ CSSD",
-  "short_name": "Kiểm kê CSSD",
-  "description": "Ứng dụng PWA quản lý kiểm tra đếm và chỉnh sửa bộ dụng cụ CSSD.",
+  "name": "Kiểm kê dụng cụ",
+  "short_name": "Kiểm kê",
+  "description": "Ứng dụng PWA kiểm tra đếm và chỉnh sửa bộ dụng cụ.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FFFDF8",
-  "theme_color": "#F5C451",
+  "background_color": "#11221A",
+  "theme_color": "#11221A",
   "lang": "vi",
   "icons": [
     {
